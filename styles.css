@@ -1,0 +1,827 @@
+/* Підключаємо Montserrat */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: #EFF0EB; 
+  color: #111827; 
+}
+
+:root {
+  --primary-green: #5FCD1E; 
+}
+
+/* Загальний контейнер: даємо відступ справа 30px для картинки */
+.container {
+  max-width: 1440px; /* Зробив трохи ширше, щоб влізли твої великі відступи */
+  margin: 0 auto;
+  padding-right: 30px; 
+}
+
+/* --- HEADER --- */
+/* Зверху 54px, зліва 46px для логотипу */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 30px; 
+  padding-left: 46px;
+}
+
+.logo img {
+  width: 159px;
+  height: 43px;
+  display: block;
+}
+
+/* Навігація */
+.main-nav {
+  display: flex;
+  gap: 32px;
+  /* Вирівнюємо меню на 53px зверху (практично в одну лінію з лого) */
+  margin-top: -1px; 
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: #111827;
+  font-weight: 500; 
+  font-size: 16px;
+}
+
+.auth-buttons {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.login-btn {
+  text-decoration: none;
+  color: var(--primary-green);
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.get-started-btn {
+  text-decoration: none;
+  color: var(--primary-green);
+  font-weight: 500;
+  font-size: 16px;
+  border: 1px solid var(--primary-green);
+  padding: 10px 24px;
+  border-radius: 50px;
+}
+
+/* --- HERO SECTION --- */
+.hero-section {
+  display: flex;
+  justify-content: space-between;
+  /* Відступ для всього тексту зліва 128px */
+  padding-left: 128px; 
+}
+
+.hero-text-block {
+  max-width: 580px; 
+  margin-top: 80px; /* Трохи опускаємо текст відносно шапки */
+}
+
+.hero-title {
+  font-size: 64px;
+  font-weight: 700; 
+  line-height: 1.07; 
+  margin-bottom: 24px;
+}
+
+.hero-title .highlight {
+  color: var(--primary-green);
+}
+
+.hero-subtitle {
+  font-family: 'Inter', 'Montserrat', sans-serif; /* Примусово ставимо потрібний шрифт */
+  font-size: 18px; /* Було 16px, робимо більшим */
+  line-height: 1.5;
+  color: #4B5563; 
+  margin-top: 20px; /* Додаємо відступ від головного заголовка */
+}
+
+/* --- КАРТИНКА --- */
+.hero-image-block {
+  /* Відступ для картинки зверху 122px */
+  margin-top: 2px; 
+  flex-shrink: 0;
+}
+
+.hero-img {
+  width: 668px;
+  height: 720px;
+  display: block;
+  object-fit: contain;
+}
+/* --- КНОПКИ (Talk to an Expert & Watch Video) --- */
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 24px; /* Відстань між двома кнопками */
+  margin-top: 28px; /* Твій відступ від дрібного тексту до кнопок */
+}
+
+.primary-btn {
+  background-color: #B6F022; /* Твій салатовий колір */
+  color: #111827;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  text-decoration: none;
+  padding: 16px 32px;
+  border-radius: 50px;
+  transition: opacity 0.3s ease;
+}
+
+.primary-btn:hover {
+  opacity: 0.8; /* Легкий ефект при наведенні для інтерактиву */
+}
+
+.video-btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #111827;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+/* Малюємо іконку Play суто кодом */
+.play-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  background-color: #1F4B24; /* Темно-зелений фон іконки */
+  color: #ffffff; /* Білий трикутник */
+  border-radius: 50%;
+  font-size: 16px;
+  padding-left: 4px; /* Трохи зміщуємо трикутник вправо для візуального балансу */
+}
+
+/* --- ЛІНІЯ ТА МАЛЕНЬКІ ТЕГИ --- */
+.hero-tags-section {
+  margin-top: 108px; /* Твій відступ від кнопок до лінії */
+  max-width: 450px; /* Обмежуємо ширину, щоб вони ставали у два рядки, як на макеті */
+}
+
+.tags-divider {
+  border: none;
+  border-top: 1px solid #111827; /* Чорна горизонтальна смуга */
+  margin-bottom: 24px; /* Відступ від лінії до самих тегів */
+}
+
+.tags-container {
+  display: flex;
+  flex-wrap: wrap; /* Дозволяє тегам переноситися на новий рядок */
+  gap: 16px; /* Відстань між тегами */
+}
+
+.tag {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 16px;
+  color: #111827;
+  border: 1px solid #111827; /* Чорна рамка */
+  border-radius: 50px; /* Робить їх овальними */
+  padding: 8px 20px;
+}
+/* --- ПАРТНЕРИ --- */
+.partners-section {
+  margin-top: 124px;
+  text-align: center; /* Вирівнюємо текст і картинку по центру */
+}
+
+.partners-title {
+  font-family: 'Inter', sans-serif;
+  font-size: 20px;
+  color: #246E79; /* Твій синьо-зелений колір */
+  margin-bottom: 24px; /* Відступ від тексту до картинки логотипів */
+}
+
+.partners-img {
+  max-width: 100%;
+  display: block;
+  margin: 0 auto; /* Центруємо картинку */
+}
+
+/* --- ВСТУП ДО FEATURES --- */
+.features-intro {
+  margin-top: 154px; /* Відступ від компаній до кнопки Features */
+  padding-left: 128px; /* Тримаємо ту саму лінію вирівнювання, що й у верхнього тексту */
+}
+
+.features-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px; /* Відступ від тегів до великого тексту */
+}
+
+/* Темно-зелена кнопка/тег */
+.features-badge {
+  background-color: #00530F; 
+  color: #ffffff; 
+  font-family: 'Montserrat', sans-serif;
+  font-size: 16px;
+  padding: 8px 24px; /* Трохи менша обводка (паддінги), ніж у головних кнопок */
+  border-radius: 50px;
+}
+
+/* Текст справа від тегу */
+.features-slogan {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  color: #363636;
+}
+
+/* Великий текст завбільшки як у хедері (64px) */
+.features-heading {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.07;
+  color: #111827;
+  max-width: 1100px; /* Обмежуємо ширину, щоб текст гарно переносився на нові рядки */
+}
+
+/* Зберігаємо салатовий для фінансів */
+.features-heading .highlight {
+  color: var(--primary-green);
+}
+
+/* Додаємо твій синій колір для money management */
+.features-heading .highlight-blue {
+  color: #246E79;
+}
+/* --- КАРТКИ (4 штуки) --- */
+.features-cards-section {
+  margin-top: 68px; /* Відступ від тексту до карток */
+  margin-bottom: 160px; /* Відступ від карток до наступного блоку */
+  padding-left: 128px; /* Зберігаємо загальну лінію */
+}
+
+.cards-grid {
+  display: grid;
+  /* Grid автоматично розставить 4 картки по 287px в один ряд */
+  grid-template-columns: repeat(4, 287px);
+  gap: 24px; 
+}
+
+.card {
+  width: 287px;
+  height: 386px;
+  border-radius: 20px; 
+  position: relative; /* Дозволяє вільно рухати картинки всередині */
+  overflow: hidden; /* САМЕ ЦЕ обрізає векторні картинки по краях! */
+  padding: 32px 24px; /* Відступи для тексту всередині карток */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* Розкидає заголовок вгору, а текст вниз */
+}
+
+/* Твої кольори для кожної картки */
+.card-1 { background-color: #CFA26C; padding: 0; } /* padding: 0, щоб картинка лягла на всю площу */
+.card-2 { background-color: #64B60A; }
+.card-3 { background-color: #B6F022; }
+.card-4 { background-color: #C8F55A; }
+
+/* Налаштування для першої картки з рукою */
+.card-image-full {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Картинка заповнить усю площу без спотворень */
+  display: block;
+}
+
+/* Шрифти всередині карток */
+.card-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 16px;
+  font-weight: 700; /* Bold */
+  color: #111827;
+  letter-spacing: -0.08em; /* Відповідає -8% у Фігмі */
+  position: relative;
+  z-index: 2; /* Текст завжди поверх картинок */
+}
+
+.card-text {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  font-weight: 500; /* Medium */
+  color: #111827;
+  position: relative;
+  z-index: 2; /* Текст завжди поверх картинок */
+}
+
+/* Векторні картинки-заглушки на фоні карток 2, 3 і 4 */
+.card-bg-icon {
+  position: absolute;
+  /* Цими значеннями ти зможеш рухати векторну картинку всередині картки */
+  bottom: -5%; 
+  right: -15%; 
+  width: 80%; /* Розмір картинки (займає 80% ширини картки) */
+  height: auto;
+  z-index: 1; /* Лежить під текстом */
+}
+/* --- НИЖНІЙ ЗЕЛЕНИЙ БЛОК --- */
+.cta-section {
+  background-color: #B6F022; 
+  background-image: url('images/logobig.svg'); 
+  background-repeat: no-repeat;
+  background-position: center bottom;
+  background-size: 100% auto; /* Забороняємо розтягувати у висоту, логотип буде рівномірно йти по ширині */
+  
+  /* Цей магічний трюк витягує зелений блок на 100% ширини екрану, ігноруючи всі обмеження */
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  padding-bottom: 120px; 
+}
+
+.cta-container {
+  max-width: 1440px; /* Синхронізуємо ширину з верхнім блоком */
+  margin: 0 auto;
+  padding-left: 128px; 
+  padding-top: 104px; 
+  display: flex;
+  gap: 50px; /* Трохи зменшив простір між карткою і текстом, щоб все ідеально влізло */
+  align-items: flex-start;
+}
+
+.black-card-img {
+  width: 520px; /* Збільшуємо розмір картки */
+  height: auto; /* Висота підтягнеться пропорційно */
+  display: block;
+  border-radius: 32px;
+  flex-shrink: 0;
+}
+
+/* --- ТЕКСТ СПРАВА --- */
+/* Підтягуємо ВЕСЬ блок з текстом вище, щоб він рівнявся з карткою */
+.cta-text-block {
+  max-width: 700px; 
+  margin-top: -30px; /* Зроби цей мінус більшим (було -8px) */
+  width: 100%;
+}
+
+/* Збільшуємо заголовок і прибираємо гігантську дірку під ним */
+.cta-heading {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 48px; /* ТУТ збільшуєш розмір шрифту (було 48px) */
+  font-weight: 700;
+  color: #111827;
+  line-height: 1.1;
+  margin-bottom: 60px; /* ТУТ зменшуєш пропуск до кружечків (було 82px) */
+  white-space: nowrap; 
+}
+
+.cta-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 30px; /* Твій відступ між кроками */
+}
+
+.step-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px; /* Відстань від кружечка до тексту */
+}
+
+/* Ваші кружечки */
+.step-icon {
+  width: 48px;
+  height: 48px;
+  display: block;
+  flex-shrink: 0; 
+}
+
+.step-text {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: #111827;
+  line-height: 1.5;
+  margin-top: 4px; /* Трохи опускаємо текст, щоб він стояв по центру кружечка */
+}
+/* --- ФУТЕР --- */
+.site-footer {
+  padding-top: 160px; /* Збільшив цей відступ (було 100), щоб опустити весь контент нижче */
+   
+}
+
+.footer-container {
+  max-width: 1440px; /* Тримаємо загальну ширину сайту */
+  margin: 0 auto;
+  padding-left: 128px; /* Ті самі 128 пікселів зліва */
+  padding-right: 128px; /* Такий самий відступ справа, щоб колонки стали гарно по центру */
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.5fr; 
+  gap: 40px;
+  margin-bottom: 30px; /* Зменшив цей відступ (було 60), щоб притиснути контент ближче до нижньої сірої лінії */
+}
+.footer-logo {
+  height: 40px;
+  margin-bottom: 24px;
+}
+
+.footer-desc {
+  color: #4B5563;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 24px;
+  max-width: 250px;
+}
+
+/* Кружечки соцмереж */
+.socials {
+  display: flex;
+  gap: 16px;
+}
+
+.social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: #111827; /* Чорні кружечки */
+  color: #B6F022; /* Салатовий текст/іконка */
+  border-radius: 50%;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  transition: all 0.3s ease; /* Плавна анімація */
+}
+
+/* Ефект при наведенні мишкою на соцмережі */
+.social-link:hover {
+  background-color: #B6F022;
+  color: #111827;
+  transform: translateY(-3px); /* Легкий підскок вгору */
+}
+
+.footer-links h4, .footer-contact h4 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: #111827;
+}
+
+.footer-links a {
+  display: block;
+  color: #4B5563;
+  text-decoration: none;
+  margin-bottom: 16px;
+  font-size: 14px;
+  transition: color 0.2s ease;
+}
+
+/* Ефект при наведенні на посилання */
+.footer-links a:hover {
+  color: #5FCD1E;
+}
+
+.footer-contact p {
+  color: #4B5563;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+/* Кнопка Support у футері */
+.footer-btn {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 12px 28px;
+  background-color: #B6F022;
+  color: #111827;
+  text-decoration: none;
+  border-radius: 50px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  transition: opacity 0.3s ease;
+}
+
+.footer-btn:hover {
+  opacity: 0.8;
+}
+
+/* Лінія і текст копірайту в самому низу */
+.footer-bottom {
+  text-align: center;
+  padding: 24px 0;
+  border-top: 1px solid #D1D5DB;
+  color: #9CA3AF;
+  font-size: 13px;
+}
+/* =========================================
+   ЛАБОРАТОРНА 9: АДАПТИВНІСТЬ (MEDIA QUERIES)
+   ========================================= */
+
+/* Для планшетів і невеликих ноутбуків (ширина до 1024px) */
+@media screen and (max-width: 1024px) {
+  /* Прибираємо гігантські відступи в 128px по боках */
+  .container, .hero-section, .features-intro, .features-cards-section, .cta-container, .footer-container {
+    padding-left: 24px !important;
+    padding-right: 24px !important;
+  }
+  
+  /* Хедер: картинка падає під текст */
+  .hero-section {
+    flex-direction: column;
+    text-align: center;
+  }
+  .hero-text-block {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Центруємо текст і кнопки */
+  }
+  .hero-image-block {
+    margin-top: 60px;
+    width: 100%;
+  }
+  .hero-img {
+    width: 100%; /* Картинка тепер гумова */
+    height: auto;
+  }
+  
+  /* Картки стають 2х2 замість одного довгого ряду */
+  .cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+    justify-items: center;
+  }
+  
+  /* Нижній зелений блок: чорна картка стає над текстом */
+  .cta-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+  }
+  .black-card-img {
+    width: 100%; /* Картка стискається разом з екраном */
+    max-width: 480px;
+    height: auto;
+  }
+  .cta-text-block {
+    margin-top: 0;
+  }
+  
+  /* Футер перебудовується в 2 колонки */
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Для мобільних телефонів (ширина до 768px) */
+@media screen and (max-width: 768px) {
+  
+  /* 1. ШАПКА: Повертаємо навігацію і зменшуємо логотип */
+  .header {
+    flex-direction: column; /* Складаємо лого, меню і кнопки в стовпчик */
+    padding-top: 24px;
+    padding-left: 0;
+    gap: 20px;
+  }
+  .logo img {
+    width: 110px; /* Робимо логотип акуратнішим на мобілці */
+    height: auto;
+  }
+  .main-nav {
+    display: flex; /* ПОВЕРТАЄМО НАВІГАЦІЮ */
+    flex-wrap: wrap; /* Дозволяємо пунктам меню переноситись */
+    justify-content: center;
+    gap: 16px;
+    margin-top: 0;
+  }
+  .auth-buttons {
+    margin-top: 10px;
+  }
+
+  /* 2. ГАРЯЧА МАГІЯ: Картинка поверх тексту */
+  .hero-section {
+    flex-direction: column-reverse; /* Оцей один рядок міняє блоки місцями! */
+    padding-left: 0;
+  }
+  .hero-image-block {
+    margin-top: 20px;
+    margin-bottom: 20px; /* Додаємо відступ, щоб картинка не липла до тексту під нею */
+  }
+
+  /* Зменшуємо гігантські шрифти */
+  .hero-title, .features-heading, .cta-heading {
+    font-size: 36px;
+  }
+  
+  .hero-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+  
+  /* 3. КАРТКИ: стають в одну колонку */
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  /* 4. ФУТЕР: центруємо все ідеально рівно */
+  .footer-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding-left: 24px; /* Прибираємо великі бокові відступи */
+    padding-right: 24px;
+  }
+  .footer-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Центруємо логотип і соцмережі у першій колонці */
+  }
+  .footer-desc {
+    margin: 0 auto 24px auto; /* Завдяки цьому тексту більше не буде косити вбік */
+  }
+  .socials {
+    justify-content: center;
+  }
+}
+/* --- ПРАЙСИНГ --- */
+.pricing-section {
+  max-width: 1240px;
+  margin: 100px auto;
+  padding: 0 24px;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.pricing-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.pricing-title {
+  font-size: 48px;
+  font-weight: 700;
+  color: #111827;
+  letter-spacing: -0.05em;
+  margin-bottom: 16px;
+}
+
+.pricing-subtitle {
+  font-size: 18px;
+  color: #4B5563;
+  font-family: 'Inter', sans-serif;
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+  align-items: center; /* Центральна картка може бути вищою */
+}
+
+.pricing-card {
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 40px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.05); /* Легка тінь для об'єму */
+  position: relative;
+}
+
+/* Центральна картка */
+.card-pro {
+  background: #E8F0FE; /* Легкий блакитний/сірий відтінок з референсу */
+  transform: scale(1.05); /* Робить її трохи більшою за інші */
+  border: 2px solid #B6F022; /* Твій зелений акцент */
+}
+
+.plan-badge {
+  display: inline-block;
+  background: #F3F4F6;
+  padding: 6px 16px;
+  border-radius: 50px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+}
+
+.badge-pro {
+  background: #ffffff;
+  color: #111827;
+}
+
+.plan-price {
+  font-size: 56px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: baseline;
+}
+
+.plan-price span {
+  font-size: 20px;
+  color: #4B5563;
+  font-weight: 500;
+}
+
+.plan-desc {
+  font-size: 16px;
+  color: #4B5563;
+  margin-bottom: 32px;
+}
+
+.plan-btn {
+  display: block;
+  text-align: center;
+  background: #111827;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 18px;
+  border-radius: 50px;
+  font-weight: 600;
+  margin-bottom: 40px;
+  transition: all 0.3s ease;
+}
+
+.card-pro .plan-btn {
+  background: #111827;
+  box-shadow: 0 10px 20px rgba(17, 24, 39, 0.3); /* Тінь під кнопкою */
+}
+
+.plan-btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+.plan-features {
+  list-style: none;
+  padding: 0;
+}
+
+.plan-features li {
+  font-size: 14px;
+  color: #4B5563;
+  margin-bottom: 16px;
+  position: relative;
+  padding-left: 24px;
+}
+
+/* Галочки перед списком */
+.plan-features li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #B6F022; /* Твій салатовий */
+  font-weight: 700;
+}
+
+/* --- ЦЕНТРАЛЬНА КАРТКА PRO (РОБИМО В СТИЛІ NEFTI) --- */
+.card-pro {
+  background: #111827; /* Наш фірмовий темний колір */
+  transform: scale(1.05);
+  border: 1px solid #B6F022;
+  /* ОСЬ ВІН - ЕФЕКТ GLOW ЧИСТИМ CSS! */
+  box-shadow: 0 0 40px rgba(182, 240, 34, 0.3), 0 20px 40px rgba(0,0,0,0.2); 
+  position: relative;
+  z-index: 2; /* Щоб світіння було над іншими картками */
+}
+
+/* Перефарбовуємо текст всередині темної картки, щоб його було видно */
+.card-pro .plan-price, 
+.card-pro .plan-desc,
+.card-pro .plan-features li {
+  color: #ffffff;
+}
+
+.card-pro .plan-price span {
+  color: #A1A1AA; /* Світло-сірий для підпису /month */
+}
+
+/* Бейджик над ціною в центральній картці */
+.badge-pro {
+  background: #B6F022; /* Салатовий фон */
+  color: #111827; /* Темний текст */
+}
+
+/* Кнопка в центральній картці */
+.card-pro .plan-btn {
+  background: #B6F022;
+  color: #111827;
+  box-shadow: 0 10px 20px rgba(182, 240, 34, 0.2); /* Світіння під самою кнопкою */
+}
+
+.card-pro .plan-btn:hover {
+  background: #ffffff;
+  color: #111827;
+}
